@@ -51,6 +51,8 @@ Columns: OrderID, OrderDate, CustomerName, Region, ProductCategory, Revenue, Qua
 # What I learned along the way🎓:
 
 The disappearing chart. My stacked column chart worked perfectly in Power BI Desktop, then showed up blank after I published it, while my other charts were fine. Fixing it taught me how the Power BI Service differs from Desktop, and how to troubleshoot fields, filters and visuals one step at a time.
+---
+⭐ If you found this project helpful, please consider giving it a star. It means a lot!
 
 Cleaning messy data. Power Query showed me that good analysis starts long before the first chart.
 
