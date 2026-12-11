@@ -34,7 +34,7 @@ The final step copies the finished tables into a warehouse, where Power BI can r
 
 From there I built a semantic model and the Power BI report on top. The whole workspace runs on a **Microsoft Fabric trial capacity (F64)**.
 
-**Data Model**
+# Data Model
 
 I used a star schema. There's one fact table, fact_sales, with one row per order, and four dimension tables around it: customers, products, regions and dates. Each dimension connects to the fact table with a one-to-many relationship, which keeps the filters clean and the report fast.
 
@@ -45,10 +45,10 @@ Period: January 2023 to December 2024
 Covers: 40 customers, 4 regions (North, South, East, West) and 3 product categories (Electronics, Furniture, Office Supplies)
 Columns: OrderID, OrderDate, CustomerName, Region, ProductCategory, Revenue, Quantity, Status
 
-**Dashboard Image:**
+# Dashboard Image:
 <img width="1151" height="728" alt="Screenshot 2026-12-11 110520" src="https://github.com/user-attachments/assets/b1a8e03a-42d4-4ab2-b57b-819fa9959a96" />
 
-**What I learned along the way:**
+# What I learned along the way:
 
 The disappearing chart. My stacked column chart worked perfectly in Power BI Desktop, then showed up blank after I published it, while my other charts were fine. Fixing it taught me how the Power BI Service differs from Desktop, and how to troubleshoot fields, filters and visuals one step at a time.
 
