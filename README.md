@@ -1,4 +1,4 @@
-# Sales_Analytics_Overview_Dashboard
+# Sales_Analytics_Overview_Dashboard🌟
 
 Hi, I'm Sana. This is my end-to-end sales analytics project.
 I took a plain sales CSV and turned it into a dashboard people can actually use, all inside Microsoft Fabric.
@@ -48,7 +48,7 @@ Columns: OrderID, OrderDate, CustomerName, Region, ProductCategory, Revenue, Qua
 # Dashboard Image:
 <img width="1151" height="728" alt="Screenshot 2026-12-11 110520" src="https://github.com/user-attachments/assets/b1a8e03a-42d4-4ab2-b57b-819fa9959a96" />
 
-# What I learned along the way:
+# What I learned along the way🎓:
 
 The disappearing chart. My stacked column chart worked perfectly in Power BI Desktop, then showed up blank after I published it, while my other charts were fine. Fixing it taught me how the Power BI Service differs from Desktop, and how to troubleshoot fields, filters and visuals one step at a time.
 
