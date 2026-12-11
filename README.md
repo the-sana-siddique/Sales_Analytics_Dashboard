@@ -1,6 +1,6 @@
 # Sales_Analytics_Overview_Dashboard🌟
 
-Hi, I'm Sana. This is my end-to-end sales analytics project.
+Hi👋, I'm Sana. This is my end-to-end sales analytics project.
 I took a plain sales CSV and turned it into a dashboard people can actually use, all inside Microsoft Fabric.
 
 **What is this project?**
